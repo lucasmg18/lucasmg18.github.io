@@ -1,0 +1,12 @@
+{
+  "titulo": "Applying Neural Combinatorial Optimization for the Generalized Regenerator Location Problem",
+  "detalle": "Noviembre de 2026 · Advances in Artificial Intelligence, Springer",
+  "fecha": "2026-11",
+  "texto": "Lucas Martín-García, Isaac Lozano-Osorio, Abraham Duarte y J. Manuel Colmenar",
+  "descripcion": "En una red óptica la señal se degrada con la distancia y hay que regenerarla por el camino. Buscamos el menor número de regeneradores que mantiene conectados todos los nodos de demanda. Una red neuronal de grafos, entrenada con aprendizaje por refuerzo, construye la solución y una búsqueda local la mejora. El método compite con el estado del arte y, en las instancias más grandes, supera a un GRASP con la misma fase de mejora.",
+  "enlaces": {
+    "Leer en Springer": "https://doi.org/10.1007/978-3-032-43170-7_25",
+    "Ficha en GRAFO": "https://grafo.etsii.urjc.es/en/publication/mart-n-garc-a-2026/"
+  },
+  "bibtex": "@incollection{martingarcia2026grlp,\n  title     = {Applying Neural Combinatorial Optimization for the Generalized Regenerator Location Problem},\n  author    = {Mart{\\'i}n-Garc{\\'i}a, Lucas and Lozano-Osorio, Isaac and Duarte, Abraham and Colmenar, J. Manuel},\n  booktitle = {Advances in Artificial Intelligence},\n  publisher = {Springer},\n  year      = {2026},\n  doi       = {10.1007/978-3-032-43170-7_25}\n}"
+}

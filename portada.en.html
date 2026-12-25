@@ -1,0 +1,24 @@
+<section class="portada">
+<div class="saludo">
+<h1>Lucas<br>Martín García</h1>
+<p class="entrada">I research how artificial intelligence can learn to solve optimization problems. I am a predoctoral researcher (FPU) in the GRAFO group at Universidad Rey Juan Carlos, Madrid.</p>
+<p class="enlaces"><a href="mailto:lucas.martin@urjc.es">Email</a><a href="https://scholar.google.com/citations?user=vVvHpr4AAAAJ">Google Scholar</a><a href="https://github.com/lucasmg18">GitHub</a><a href="https://www.linkedin.com/in/martingarcialucas/">LinkedIn</a></p>
+</div>
+<img src="../imagenes/lucas.jpg" width="721" height="1280" alt="Lucas Martín García, smiling, in a dark suit in front of a green wall">
+</section>
+<section class="demo" id="demo" aria-labelledby="demo-titulo">
+<div class="demo-texto">
+<h2 id="demo-titulo">Where would you open the warehouses?</h2>
+<p>Each dot is a client and each square is a place where you can open a warehouse. Opening them costs money. So does leaving clients far away.</p>
+<p>This is the facility location problem, which is part of my research. Select the squares, bring the cost down and see how you compare with the algorithm.</p>
+<div class="demo-panel" hidden>
+<dl><div><dt>Total cost</dt><dd id="demo-coste">0</dd></div><div><dt>Open warehouses</dt><dd id="demo-abiertos">0</dd></div></dl>
+<p id="demo-mensaje" aria-live="polite"></p>
+<label for="demo-precio">Price of opening a warehouse: <output id="demo-precio-valor">90</output></label>
+<input type="range" id="demo-precio" min="20" max="240" step="10" value="90">
+<div class="demo-botones"><button type="button" class="principal" id="demo-resolver">Let the algorithm solve it</button><button type="button" id="demo-nuevo">New map</button></div>
+</div>
+<noscript><p>Turn on JavaScript to use this demo.</p></noscript>
+</div>
+<div class="demo-mapa" id="demo-mapa"></div>
+</section>

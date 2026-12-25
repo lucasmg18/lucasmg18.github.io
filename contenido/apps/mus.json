@@ -1,0 +1,9 @@
+{
+  "titulo": "MusMarca",
+  "detalle": "Aplicación para Android",
+  "fecha": "2020",
+  "texto": "Un marcador para jugar al mus con el móvil sobre la mesa. Apunta los tantos con un toque y permite deshacer los errores. Supera las 10.000 descargas en Google Play.",
+  "enlaces": {
+    "Descargar en Google Play": "https://play.google.com/store/apps/details?id=app.lukass.musmarca&hl=es"
+  }
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="{{idioma}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{titulo}}</title>
+<meta name="description" content="{{descripcion}}">
+<link rel="canonical" href="{{url}}">
+<link rel="alternate" hreflang="es" href="{{url_es}}">
+<link rel="alternate" hreflang="en" href="{{url_en}}">
+<link rel="alternate" hreflang="x-default" href="{{url_es}}">
+<meta property="og:title" content="{{titulo}}">
+<meta property="og:description" content="{{descripcion}}">
+<meta property="og:image" content="https://lucasmg18.github.io/imagenes/retrato.jpg">
+<link rel="icon" href="{{raiz}}icono.svg" type="image/svg+xml">
+<link rel="preload" href="{{raiz}}fuentes/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{raiz}}estilo.css">
+<script>try{const t=localStorage.getItem("tema");if(t)document.documentElement.dataset.tema=t}catch(e){}</script>
+<script src="{{raiz}}web.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#principal">{{saltar}}</a>
+<header class="barra">
+<a class="marca" href="index.html">Lucas Martín García</a>
+<button type="button" class="menu" aria-expanded="false" aria-controls="navegacion" hidden>{{menu_boton}}</button>
+<nav id="navegacion" aria-label="{{navegacion}}">{{menu}}</nav>
+{{cambiar_idioma}}
+<button type="button" class="tema" aria-label="{{tema}}" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</header>
+<main id="principal">
+{{contenido}}
+</main>
+<footer class="pie">
+<p>{{contacto}} <a href="mailto:lucas.martin@urjc.es">lucas.martin@urjc.es</a></p>
+<p class="enlaces"><a href="https://scholar.google.com/citations?user=vVvHpr4AAAAJ">Google Scholar</a><a href="https://github.com/lucasmg18">GitHub</a><a href="https://www.linkedin.com/in/martingarcialucas/">LinkedIn</a><a href="https://grafo.etsii.urjc.es/en/author/lucas-martin-garcia/">GRAFO</a></p>
+</footer>
+</body>
+</html>

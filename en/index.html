@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Martín García</title>
+<meta name="description" content="Lucas Martín García, predoctoral researcher in artificial intelligence and optimization in the GRAFO group at Universidad Rey Juan Carlos.">
+<link rel="canonical" href="https://lucasmg18.github.io/en/">
+<link rel="alternate" hreflang="es" href="https://lucasmg18.github.io/">
+<link rel="alternate" hreflang="en" href="https://lucasmg18.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://lucasmg18.github.io/">
+<meta property="og:title" content="Lucas Martín García">
+<meta property="og:description" content="Lucas Martín García, predoctoral researcher in artificial intelligence and optimization in the GRAFO group at Universidad Rey Juan Carlos.">
+<meta property="og:image" content="https://lucasmg18.github.io/imagenes/retrato.jpg">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="preload" href="../fuentes/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<script>try{const t=localStorage.getItem("tema");if(t)document.documentElement.dataset.tema=t}catch(e){}</script>
+<script src="../web.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#principal">Skip to content</a>
+<header class="barra">
+<a class="marca" href="index.html">Lucas Martín García</a>
+<button type="button" class="menu" aria-expanded="false" aria-controls="navegacion" hidden>Menu</button>
+<nav id="navegacion" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="career.html">Career</a><a href="awards.html">Awards</a><a href="projects.html">Projects</a></nav>
+<a class="idioma" href="../index.html" lang="es" hreflang="es" aria-label="Español" title="Español">ES</a>
+<button type="button" class="tema" aria-label="Switch between light and dark theme" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</header>
+<main id="principal">
+<section class="portada">
+<div class="saludo">
+<h1>Lucas<br>Martín García</h1>
+<p class="entrada">I research how artificial intelligence can learn to solve optimization problems. I am a predoctoral researcher (FPU) in the GRAFO group at Universidad Rey Juan Carlos, Madrid.</p>
+<p class="enlaces"><a href="mailto:lucas.martin@urjc.es">Email</a><a href="https://scholar.google.com/citations?user=vVvHpr4AAAAJ">Google Scholar</a><a href="https://github.com/lucasmg18">GitHub</a><a href="https://www.linkedin.com/in/martingarcialucas/">LinkedIn</a></p>
+</div>
+<img src="../imagenes/lucas.jpg" width="721" height="1280" alt="Lucas Martín García, smiling, in a dark suit in front of a green wall">
+</section>
+<section class="demo" id="demo" aria-labelledby="demo-titulo">
+<div class="demo-texto">
+<h2 id="demo-titulo">Where would you open the warehouses?</h2>
+<p>Each dot is a client and each square is a place where you can open a warehouse. Opening them costs money. So does leaving clients far away.</p>
+<p>This is the facility location problem, which is part of my research. Select the squares, bring the cost down and see how you compare with the algorithm.</p>
+<div class="demo-panel" hidden>
+<dl><div><dt>Total cost</dt><dd id="demo-coste">0</dd></div><div><dt>Open warehouses</dt><dd id="demo-abiertos">0</dd></div></dl>
+<p id="demo-mensaje" aria-live="polite"></p>
+<label for="demo-precio">Price of opening a warehouse: <output id="demo-precio-valor">90</output></label>
+<input type="range" id="demo-precio" min="20" max="240" step="10" value="90">
+<div class="demo-botones"><button type="button" class="principal" id="demo-resolver">Let the algorithm solve it</button><button type="button" id="demo-nuevo">New map</button></div>
+</div>
+<noscript><p>Turn on JavaScript to use this demo.</p></noscript>
+</div>
+<div class="demo-mapa" id="demo-mapa"></div>
+</section>
+<section class="bloque" id="publicaciones"><h2>Latest publications</h2><div class="pareja"><article class="ficha"><h3>Applying Neural Combinatorial Optimization for the Generalized Regenerator Location Problem</h3><p class="detalle">November 2026 · Advances in Artificial Intelligence, Springer</p><p class="autores">Lucas Martín-García, Isaac Lozano-Osorio, Abraham Duarte and J. Manuel Colmenar</p><p>In an optical network the signal degrades with distance and has to be regenerated along the way. We look for the smallest number of regenerators that keeps every demand node connected. A graph neural network, trained with reinforcement learning, builds the solution and a local search improves it. The method is competitive with the state of the art and, on the largest instances, outperforms a GRASP with the same improvement phase.</p><p class="enlaces"><a href="https://doi.org/10.1007/978-3-032-43170-7_25">Read at Springer</a><a href="https://grafo.etsii.urjc.es/en/publication/mart-n-garc-a-2026/">GRAFO page</a></p><details class="cita"><summary>Cite</summary><pre tabindex="0">@incollection{martingarcia2026grlp,
+  title     = {Applying Neural Combinatorial Optimization for the Generalized Regenerator Location Problem},
+  author    = {Mart{\&#x27;i}n-Garc{\&#x27;i}a, Lucas and Lozano-Osorio, Isaac and Duarte, Abraham and Colmenar, J. Manuel},
+  booktitle = {Advances in Artificial Intelligence},
+  publisher = {Springer},
+  year      = {2026},
+  doi       = {10.1007/978-3-032-43170-7_25}
+}</pre><button type="button" class="copiar" hidden>Copy BibTeX</button></details></article><article class="ficha"><h3>A Machine Learning Enhanced Variable Neighborhood Search Approach for the Uncapacitated Facility Location Problem</h3><p class="detalle">2026 · Variable Neighborhood Search (ICVNS 2025), LNCS 16256, pp. 15–30, Springer</p><p class="autores">Lucas Martín-García, Isaac Lozano-Osorio, J. Manuel Colmenar and Belén Melián-Batista</p><p>We decide which facilities to open so that every client is served at the lowest cost. From one run to the next, the algorithm learns which facilities tend to appear in good solutions and uses them as the starting point of a variable neighborhood search. Taking the best of 30 runs, it reaches the optimum in 766 of the 802 test instances.</p><p class="enlaces"><a href="https://doi.org/10.1007/978-3-032-19582-1_2">Read at Springer</a><a href="https://isaaclo97.github.io/congresos/ICVNS-UFLP-Articulo-2025.pdf">PDF</a></p><details class="cita"><summary>Cite</summary><pre tabindex="0">@inproceedings{martingarcia2026uflp,
+  title     = {A Machine Learning Enhanced Variable Neighborhood Search Approach for the Uncapacitated Facility Location Problem},
+  author    = {Mart{\&#x27;i}n-Garc{\&#x27;i}a, Lucas and Lozano-Osorio, Isaac and Colmenar, J. Manuel and Meli{\&#x27;a}n-Batista, Bel{\&#x27;e}n},
+  booktitle = {Variable Neighborhood Search},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {16256},
+  pages     = {15--30},
+  publisher = {Springer},
+  year      = {2026},
+  doi       = {10.1007/978-3-032-19582-1_2}
+}</pre><button type="button" class="copiar" hidden>Copy BibTeX</button></details></article></div><p class="mas"><a href="research.html">All research</a></p></section><section class="bloque" id="reciente"><h2>Recent career</h2><div class="cronograma"><section class="anio"><h3 class="anio-num">Now</h3><ol><li class="hito" data-tipo="formacion"><details><summary><span class="titulo">PhD in Artificial Intelligence</span><span class="detalle">Universidad Rey Juan Carlos</span></summary><div class="cuerpo"><p>I study how to combine machine learning and metaheuristics to solve combinatorial optimization problems. I work in the GRAFO research group on a predoctoral FPU contract.</p></div></details></li><li class="hito" data-tipo="experiencia"><details><summary><span class="titulo">Predoctoral researcher (FPU)</span><span class="detalle">Universidad Rey Juan Carlos · GRAFO group</span></summary><div class="cuerpo"><p>A contract from the Spanish university teacher training programme (FPU) to complete my PhD thesis in artificial intelligence and optimization.</p></div></details></li></ol></section><section class="anio"><h3 class="anio-num">2025</h3><ol><li class="hito" data-tipo="experiencia"><details><summary><span class="titulo">Predoctoral researcher in training, YEI grant</span><span class="detalle">February 2025 · Comunidad de Madrid</span></summary><div class="cuerpo"><p>A contract funded by a competitive grant for hiring predoctoral researchers in training.</p></div></details></li></ol></section><section class="anio"><h3 class="anio-num">2024</h3><ol><li class="hito" data-tipo="formacion"><details><summary><span class="titulo">Master&#x27;s in Artificial Intelligence Research</span><span class="detalle">October 2024 – July 2025 · Universidad Internacional Menéndez Pelayo</span></summary><div class="cuerpo"><p>Master&#x27;s thesis on artificial intelligence and optimization algorithms for the uncapacitated facility location problem (UFLP).</p></div></details></li><li class="hito" data-tipo="experiencia"><details><summary><span class="titulo">Scientific and technical research staff</span><span class="detalle">Joined in October 2024 · Universidad Rey Juan Carlos</span></summary><div class="cuerpo"><p>Research and implementation of optimization algorithms in two projects: a new holistic methodology for configuring, comparing and evaluating metaheuristics, and the AI4DDS Chair (Artificial Intelligence for Data Driven Solutions).</p></div></details></li><li class="hito" data-tipo="experiencia"><details><summary><span class="titulo">Google Summer of Code with OpenAstronomy</span><span class="detalle">May – September 2024 · Remote</span></summary><div class="cuerpo"><p>I developed deep learning architectures for astronomical archives, in collaboration with IPAC-Caltech and the NASA Science Platform Initiative.</p><p class="enlaces"><a href="https://github.com/OpenAstronomy/rnn-lightcurve-gapfill">See the project</a></p></div></details></li></ol></section></div><p class="mas"><a href="career.html">Full career</a></p></section><section class="bloque" id="destacados"><h2>Projects</h2><div class="pareja"><article class="ficha"><h3>Google Summer of Code · OpenAstronomy</h3><p class="detalle">2024 · With IPAC-Caltech and the NASA Science Platform Initiative</p><p>I was selected for the international Google programme to develop artificial intelligence for astronomy. Telescopes do not observe without pause, so the records of how an object changes in brightness are left full of gaps. I developed recurrent neural networks that learn to fill them in, mentored by Jessica Krick and Shoubaneh Hemmati.</p><p class="enlaces"><a href="https://github.com/OpenAstronomy/rnn-lightcurve-gapfill">Code</a><a href="https://lucasmartingarciagsoc24openastronomy.blogspot.com/">Project blog</a><a href="https://summerofcode.withgoogle.com/programs/2024/projects/CR12H6Wf">Google project page</a></p></article><article class="ficha"><h3>MusMarca</h3><p class="detalle">Android app</p><p>A scoreboard for playing mus, the Spanish card game, with your phone on the table. It adds points with a tap and lets you undo mistakes. It has passed 10,000 downloads on Google Play.</p><p class="enlaces"><a href="https://play.google.com/store/apps/details?id=app.lukass.musmarca&amp;hl=es">Get it on Google Play</a></p></article></div><p class="mas"><a href="projects.html">All projects</a></p></section>
+</main>
+<footer class="pie">
+<p>Want to talk? Write to me at <a href="mailto:lucas.martin@urjc.es">lucas.martin@urjc.es</a></p>
+<p class="enlaces"><a href="https://scholar.google.com/citations?user=vVvHpr4AAAAJ">Google Scholar</a><a href="https://github.com/lucasmg18">GitHub</a><a href="https://www.linkedin.com/in/martingarcialucas/">LinkedIn</a><a href="https://grafo.etsii.urjc.es/en/author/lucas-martin-garcia/">GRAFO</a></p>
+</footer>
+</body>
+</html>

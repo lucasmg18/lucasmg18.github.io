@@ -1,0 +1,24 @@
+<section class="portada">
+<div class="saludo">
+<h1>Lucas<br>Martín García</h1>
+<p class="entrada">Investigo cómo la inteligencia artificial puede aprender a resolver problemas de optimización. Soy investigador predoctoral FPU en el grupo GRAFO de la Universidad Rey Juan Carlos.</p>
+<p class="enlaces"><a href="mailto:lucas.martin@urjc.es">Correo</a><a href="https://scholar.google.com/citations?user=vVvHpr4AAAAJ">Google Scholar</a><a href="https://github.com/lucasmg18">GitHub</a><a href="https://www.linkedin.com/in/martingarcialucas/">LinkedIn</a></p>
+</div>
+<img src="imagenes/lucas.jpg" width="721" height="1280" alt="Lucas Martín García, sonriente, con traje oscuro ante un jardín vertical">
+</section>
+<section class="demo" id="demo" aria-labelledby="demo-titulo">
+<div class="demo-texto">
+<h2 id="demo-titulo">¿Dónde abrirías los almacenes?</h2>
+<p>Cada punto es un cliente y cada cuadrado, un lugar donde puedes abrir un almacén. Abrirlos cuesta dinero. Dejar lejos a los clientes, también.</p>
+<p>Es el problema de localización de instalaciones, al que dedico parte de mi investigación. Pulsa los cuadrados, baja el coste y compárate con el algoritmo.</p>
+<div class="demo-panel" hidden>
+<dl><div><dt>Coste total</dt><dd id="demo-coste">0</dd></div><div><dt>Almacenes abiertos</dt><dd id="demo-abiertos">0</dd></div></dl>
+<p id="demo-mensaje" aria-live="polite"></p>
+<label for="demo-precio">Precio de abrir un almacén: <output id="demo-precio-valor">90</output></label>
+<input type="range" id="demo-precio" min="20" max="240" step="10" value="90">
+<div class="demo-botones"><button type="button" class="principal" id="demo-resolver">Que lo resuelva el algoritmo</button><button type="button" id="demo-nuevo">Otro mapa</button></div>
+</div>
+<noscript><p>Activa JavaScript para usar esta demostración.</p></noscript>
+</div>
+<div class="demo-mapa" id="demo-mapa"></div>
+</section>

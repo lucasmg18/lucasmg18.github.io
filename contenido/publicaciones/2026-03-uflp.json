@@ -1,0 +1,12 @@
+{
+  "titulo": "A Machine Learning Enhanced Variable Neighborhood Search Approach for the Uncapacitated Facility Location Problem",
+  "detalle": "2026 · Variable Neighborhood Search (ICVNS 2025), LNCS 16256, pp. 15–30, Springer",
+  "fecha": "2026-03",
+  "texto": "Lucas Martín-García, Isaac Lozano-Osorio, J. Manuel Colmenar y Belén Melián-Batista",
+  "descripcion": "Decidimos qué instalaciones abrir para atender a todos los clientes con el menor coste. El algoritmo aprende, de una ejecución a otra, qué instalaciones suelen aparecer en las buenas soluciones y las usa como punto de partida de una búsqueda de vecindad variable. Tomando la mejor de 30 ejecuciones, alcanza el óptimo en 766 de las 802 instancias de prueba.",
+  "enlaces": {
+    "Leer en Springer": "https://doi.org/10.1007/978-3-032-19582-1_2",
+    "PDF": "https://isaaclo97.github.io/congresos/ICVNS-UFLP-Articulo-2025.pdf"
+  },
+  "bibtex": "@inproceedings{martingarcia2026uflp,\n  title     = {A Machine Learning Enhanced Variable Neighborhood Search Approach for the Uncapacitated Facility Location Problem},\n  author    = {Mart{\\'i}n-Garc{\\'i}a, Lucas and Lozano-Osorio, Isaac and Colmenar, J. Manuel and Meli{\\'a}n-Batista, Bel{\\'e}n},\n  booktitle = {Variable Neighborhood Search},\n  series    = {Lecture Notes in Computer Science},\n  volume    = {16256},\n  pages     = {15--30},\n  publisher = {Springer},\n  year      = {2026},\n  doi       = {10.1007/978-3-032-19582-1_2}\n}"
+}

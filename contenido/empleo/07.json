@@ -1,0 +1,9 @@
+{
+  "titulo": "Google Summer of Code con OpenAstronomy",
+  "detalle": "Mayo – septiembre de 2024 · En remoto",
+  "fecha": "2024-05",
+  "texto": "Desarrollé arquitecturas de aprendizaje profundo para archivos astronómicos, en colaboración con IPAC-Caltech y la NASA Science Platform Initiative.",
+  "enlaces": {
+    "Ver el proyecto": "https://github.com/OpenAstronomy/rnn-lightcurve-gapfill"
+  }
+}

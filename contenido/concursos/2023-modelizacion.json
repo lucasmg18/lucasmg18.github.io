@@ -1,0 +1,9 @@
+{
+  "titulo": "Primer premio del Concurso de Modelización de Empresas",
+  "detalle": "Noviembre de 2023 · Universidad Complutense de Madrid y GMV",
+  "fecha": "2023-11",
+  "texto": "Ganamos en un equipo de cuatro con un clasificador que distingue 33 tipos de fruta. El reto era entrenarlo a partir de muy pocas imágenes, así que generamos el resto con aumento de datos y redes generativas.",
+  "enlaces": {
+    "Ver la solución": "https://github.com/lucasmg18/Awarded-Modeling-Competition"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "titulo": "Google Summer of Code · OpenAstronomy",
+  "detalle": "2024 · Con IPAC-Caltech y la NASA Science Platform Initiative",
+  "fecha": "2024-05",
+  "texto": "Fui seleccionado en el programa internacional de Google para desarrollar inteligencia artificial aplicada a la astronomía. Los telescopios no observan sin pausa, así que los registros de cómo cambia el brillo de un objeto quedan llenos de huecos. Desarrollé redes neuronales recurrentes que aprenden a completarlos, con la mentoría de Jessica Krick y Shoubaneh Hemmati.",
+  "enlaces": {
+    "Código": "https://github.com/OpenAstronomy/rnn-lightcurve-gapfill",
+    "Diario del proyecto": "https://lucasmartingarciagsoc24openastronomy.blogspot.com/",
+    "Ficha en Google": "https://summerofcode.withgoogle.com/programs/2024/projects/CR12H6Wf"
+  }
+}

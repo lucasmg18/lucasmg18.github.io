@@ -1,0 +1,13 @@
+{
+  "titulo": "Búsqueda de vecindad variable para el problema de localización de instalaciones sin capacidad",
+  "detalle": "2025 · Actas del XVI Congreso MAEB, pp. 179–188",
+  "fecha": "2025-05",
+  "texto": "Lucas Martín-García, Isaac Lozano-Osorio, J. Manuel Colmenar y Belén Melián-Batista",
+  "descripcion": "Proponemos una búsqueda que abre y cierra instalaciones para equilibrar la exploración de soluciones nuevas y la mejora de las que ya son buenas. Obtiene soluciones cercanas al óptimo en poco tiempo.",
+  "enlaces": {
+    "Leer en OpenReview": "https://openreview.net/forum?id=6qX1cZxFbe",
+    "Ficha en GRAFO": "https://grafo.etsii.urjc.es/en/publication/martin-garcia-2025/",
+    "Dialnet": "https://dialnet.unirioja.es/servlet/autor?codigo=7000955"
+  },
+  "bibtex": "@inproceedings{martingarcia2025maeb,\n  title     = {B{\\'u}squeda de vecindad variable para el problema de localizaci{\\'o}n de instalaciones sin capacidad},\n  author    = {Mart{\\'i}n-Garc{\\'i}a, Lucas and Lozano-Osorio, Isaac and Colmenar, J. Manuel and Meli{\\'a}n-Batista, Bel{\\'e}n},\n  booktitle = {Actas del XVI Congreso Espa{\\~n}ol de Metaheur{\\'i}sticas, Algoritmos Evolutivos y Bioinspirados (MAEB 2025)},\n  pages     = {179--188},\n  year      = {2025}\n}"
+}

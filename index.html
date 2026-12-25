@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Martín García</title>
+<meta name="description" content="Lucas Martín García, investigador predoctoral en inteligencia artificial y optimización en el grupo GRAFO de la Universidad Rey Juan Carlos.">
+<link rel="canonical" href="https://lucasmg18.github.io/">
+<link rel="alternate" hreflang="es" href="https://lucasmg18.github.io/">
+<link rel="alternate" hreflang="en" href="https://lucasmg18.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://lucasmg18.github.io/">
+<meta property="og:title" content="Lucas Martín García">
+<meta property="og:description" content="Lucas Martín García, investigador predoctoral en inteligencia artificial y optimización en el grupo GRAFO de la Universidad Rey Juan Carlos.">
+<meta property="og:image" content="https://lucasmg18.github.io/imagenes/retrato.jpg">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="preload" href="fuentes/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script>try{const t=localStorage.getItem("tema");if(t)document.documentElement.dataset.tema=t}catch(e){}</script>
+<script src="web.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+<header class="barra">
+<a class="marca" href="index.html">Lucas Martín García</a>
+<button type="button" class="menu" aria-expanded="false" aria-controls="navegacion" hidden>Menú</button>
+<nav id="navegacion" aria-label="Principal"><a href="index.html" aria-current="page">Inicio</a><a href="investigacion.html">Investigación</a><a href="docencia.html">Docencia</a><a href="trayectoria.html">Trayectoria</a><a href="reconocimientos.html">Reconocimientos</a><a href="proyectos.html">Proyectos</a></nav>
+<a class="idioma" href="en/index.html" lang="en" hreflang="en" aria-label="English" title="English">EN</a>
+<button type="button" class="tema" aria-label="Cambiar entre tema claro y oscuro" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</header>
+<main id="principal">
+<section class="portada">
+<div class="saludo">
+<h1>Lucas<br>Martín García</h1>
+<p class="entrada">Investigo cómo la inteligencia artificial puede aprender a resolver problemas de optimización. Soy investigador predoctoral FPU en el grupo GRAFO de la Universidad Rey Juan Carlos.</p>
+<p class="enlaces"><a href="mailto:lucas.martin@urjc.es">Correo</a><a href="https://scholar.google.com/citations?user=vVvHpr4AAAAJ">Google Scholar</a><a href="https://github.com/lucasmg18">GitHub</a><a href="https://www.linkedin.com/in/martingarcialucas/">LinkedIn</a></p>
+</div>
+<img src="imagenes/lucas.jpg" width="721" height="1280" alt="Lucas Martín García, sonriente, con traje oscuro ante un jardín vertical">
+</section>
+<section class="demo" id="demo" aria-labelledby="demo-titulo">
+<div class="demo-texto">
+<h2 id="demo-titulo">¿Dónde abrirías los almacenes?</h2>
+<p>Cada punto es un cliente y cada cuadrado, un lugar donde puedes abrir un almacén. Abrirlos cuesta dinero. Dejar lejos a los clientes, también.</p>
+<p>Es el problema de localización de instalaciones, al que dedico parte de mi investigación. Pulsa los cuadrados, baja el coste y compárate con el algoritmo.</p>
+<div class="demo-panel" hidden>
+<dl><div><dt>Coste total</dt><dd id="demo-coste">0</dd></div><div><dt>Almacenes abiertos</dt><dd id="demo-abiertos">0</dd></div></dl>
+<p id="demo-mensaje" aria-live="polite"></p>
+<label for="demo-precio">Precio de abrir un almacén: <output id="demo-precio-valor">90</output></label>
+<input type="range" id="demo-precio" min="20" max="240" step="10" value="90">
+<div class="demo-botones"><button type="button" class="principal" id="demo-resolver">Que lo resuelva el algoritmo</button><button type="button" id="demo-nuevo">Otro mapa</button></div>
+</div>
+<noscript><p>Activa JavaScript para usar esta demostración.</p></noscript>
+</div>
+<div class="demo-mapa" id="demo-mapa"></div>
+</section>
+<section class="bloque" id="publicaciones"><h2>Últimas publicaciones</h2><div class="pareja"><article class="ficha"><h3>Applying Neural Combinatorial Optimization for the Generalized Regenerator Location Problem</h3><p class="detalle">Noviembre de 2026 · Advances in Artificial Intelligence, Springer</p><p class="autores">Lucas Martín-García, Isaac Lozano-Osorio, Abraham Duarte y J. Manuel Colmenar</p><p>En una red óptica la señal se degrada con la distancia y hay que regenerarla por el camino. Buscamos el menor número de regeneradores que mantiene conectados todos los nodos de demanda. Una red neuronal de grafos, entrenada con aprendizaje por refuerzo, construye la solución y una búsqueda local la mejora. El método compite con el estado del arte y, en las instancias más grandes, supera a un GRASP con la misma fase de mejora.</p><p class="enlaces"><a href="https://doi.org/10.1007/978-3-032-43170-7_25">Leer en Springer</a><a href="https://grafo.etsii.urjc.es/en/publication/mart-n-garc-a-2026/">Ficha en GRAFO</a></p><details class="cita"><summary>Citar</summary><pre tabindex="0">@incollection{martingarcia2026grlp,
+  title     = {Applying Neural Combinatorial Optimization for the Generalized Regenerator Location Problem},
+  author    = {Mart{\&#x27;i}n-Garc{\&#x27;i}a, Lucas and Lozano-Osorio, Isaac and Duarte, Abraham and Colmenar, J. Manuel},
+  booktitle = {Advances in Artificial Intelligence},
+  publisher = {Springer},
+  year      = {2026},
+  doi       = {10.1007/978-3-032-43170-7_25}
+}</pre><button type="button" class="copiar" hidden>Copiar BibTeX</button></details></article><article class="ficha"><h3>A Machine Learning Enhanced Variable Neighborhood Search Approach for the Uncapacitated Facility Location Problem</h3><p class="detalle">2026 · Variable Neighborhood Search (ICVNS 2025), LNCS 16256, pp. 15–30, Springer</p><p class="autores">Lucas Martín-García, Isaac Lozano-Osorio, J. Manuel Colmenar y Belén Melián-Batista</p><p>Decidimos qué instalaciones abrir para atender a todos los clientes con el menor coste. El algoritmo aprende, de una ejecución a otra, qué instalaciones suelen aparecer en las buenas soluciones y las usa como punto de partida de una búsqueda de vecindad variable. Tomando la mejor de 30 ejecuciones, alcanza el óptimo en 766 de las 802 instancias de prueba.</p><p class="enlaces"><a href="https://doi.org/10.1007/978-3-032-19582-1_2">Leer en Springer</a><a href="https://isaaclo97.github.io/congresos/ICVNS-UFLP-Articulo-2025.pdf">PDF</a></p><details class="cita"><summary>Citar</summary><pre tabindex="0">@inproceedings{martingarcia2026uflp,
+  title     = {A Machine Learning Enhanced Variable Neighborhood Search Approach for the Uncapacitated Facility Location Problem},
+  author    = {Mart{\&#x27;i}n-Garc{\&#x27;i}a, Lucas and Lozano-Osorio, Isaac and Colmenar, J. Manuel and Meli{\&#x27;a}n-Batista, Bel{\&#x27;e}n},
+  booktitle = {Variable Neighborhood Search},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {16256},
+  pages     = {15--30},
+  publisher = {Springer},
+  year      = {2026},
+  doi       = {10.1007/978-3-032-19582-1_2}
+}</pre><button type="button" class="copiar" hidden>Copiar BibTeX</button></details></article></div><p class="mas"><a href="investigacion.html">Toda la investigación</a></p></section><section class="bloque" id="reciente"><h2>Trayectoria reciente</h2><div class="cronograma"><section class="anio"><h3 class="anio-num">Ahora</h3><ol><li class="hito" data-tipo="formacion"><details><summary><span class="titulo">Doctorado en inteligencia artificial</span><span class="detalle">Universidad Rey Juan Carlos</span></summary><div class="cuerpo"><p>Investigo cómo combinar aprendizaje automático y metaheurísticas para resolver problemas de optimización combinatoria. Lo hago en el grupo GRAFO, con un contrato predoctoral FPU.</p></div></details></li><li class="hito" data-tipo="experiencia"><details><summary><span class="titulo">Investigador predoctoral FPU</span><span class="detalle">Universidad Rey Juan Carlos · Grupo GRAFO</span></summary><div class="cuerpo"><p>Contrato de Formación de Profesorado Universitario para desarrollar mi tesis doctoral en inteligencia artificial y optimización.</p></div></details></li></ol></section><section class="anio"><h3 class="anio-num">2025</h3><ol><li class="hito" data-tipo="experiencia"><details><summary><span class="titulo">Investigador predoctoral en formación, ayuda YEI</span><span class="detalle">Febrero de 2025 · Comunidad de Madrid</span></summary><div class="cuerpo"><p>Contrato financiado con una ayuda competitiva para la contratación de personal investigador predoctoral en formación.</p></div></details></li></ol></section><section class="anio"><h3 class="anio-num">2024</h3><ol><li class="hito" data-tipo="formacion"><details><summary><span class="titulo">Máster en Investigación en Inteligencia Artificial</span><span class="detalle">Octubre de 2024 – julio de 2025 · Universidad Internacional Menéndez Pelayo</span></summary><div class="cuerpo"><p>Trabajo de fin de máster sobre inteligencia artificial y algoritmos de optimización para el problema de localización de instalaciones sin capacidad (UFLP).</p></div></details></li><li class="hito" data-tipo="experiencia"><details><summary><span class="titulo">Personal científico técnico investigador</span><span class="detalle">Incorporación en octubre de 2024 · Universidad Rey Juan Carlos</span></summary><div class="cuerpo"><p>Investigación e implementación de algoritmos de optimización en dos proyectos: una nueva metodología holística para configurar, comparar y evaluar metaheurísticas, y la Cátedra AI4DDS (Artificial Intelligence for Data Driven Solutions).</p></div></details></li><li class="hito" data-tipo="experiencia"><details><summary><span class="titulo">Google Summer of Code con OpenAstronomy</span><span class="detalle">Mayo – septiembre de 2024 · En remoto</span></summary><div class="cuerpo"><p>Desarrollé arquitecturas de aprendizaje profundo para archivos astronómicos, en colaboración con IPAC-Caltech y la NASA Science Platform Initiative.</p><p class="enlaces"><a href="https://github.com/OpenAstronomy/rnn-lightcurve-gapfill">Ver el proyecto</a></p></div></details></li></ol></section></div><p class="mas"><a href="trayectoria.html">Toda la trayectoria</a></p></section><section class="bloque" id="destacados"><h2>Proyectos</h2><div class="pareja"><article class="ficha"><h3>Google Summer of Code · OpenAstronomy</h3><p class="detalle">2024 · Con IPAC-Caltech y la NASA Science Platform Initiative</p><p>Fui seleccionado en el programa internacional de Google para desarrollar inteligencia artificial aplicada a la astronomía. Los telescopios no observan sin pausa, así que los registros de cómo cambia el brillo de un objeto quedan llenos de huecos. Desarrollé redes neuronales recurrentes que aprenden a completarlos, con la mentoría de Jessica Krick y Shoubaneh Hemmati.</p><p class="enlaces"><a href="https://github.com/OpenAstronomy/rnn-lightcurve-gapfill">Código</a><a href="https://lucasmartingarciagsoc24openastronomy.blogspot.com/">Diario del proyecto</a><a href="https://summerofcode.withgoogle.com/programs/2024/projects/CR12H6Wf">Ficha en Google</a></p></article><article class="ficha"><h3>MusMarca</h3><p class="detalle">Aplicación para Android</p><p>Un marcador para jugar al mus con el móvil sobre la mesa. Apunta los tantos con un toque y permite deshacer los errores. Supera las 10.000 descargas en Google Play.</p><p class="enlaces"><a href="https://play.google.com/store/apps/details?id=app.lukass.musmarca&amp;hl=es">Descargar en Google Play</a></p></article></div><p class="mas"><a href="proyectos.html">Todos los proyectos</a></p></section>
+</main>
+<footer class="pie">
+<p>¿Hablamos? Escríbeme a <a href="mailto:lucas.martin@urjc.es">lucas.martin@urjc.es</a></p>
+<p class="enlaces"><a href="https://scholar.google.com/citations?user=vVvHpr4AAAAJ">Google Scholar</a><a href="https://github.com/lucasmg18">GitHub</a><a href="https://www.linkedin.com/in/martingarcialucas/">LinkedIn</a><a href="https://grafo.etsii.urjc.es/en/author/lucas-martin-garcia/">GRAFO</a></p>
+</footer>
+</body>
+</html>

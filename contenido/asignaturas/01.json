@@ -1,0 +1,9 @@
+{
+  "titulo": "Docencia universitaria",
+  "detalle": "Universidad Rey Juan Carlos",
+  "fecha": "actual",
+  "texto": "Imparto clases en la URJC mientras desarrollo mi tesis doctoral.",
+  "enlaces": {
+    "Ficha en la URJC": "https://servicios.urjc.es/pdi/ver/lucas.martin"
+  }
+}

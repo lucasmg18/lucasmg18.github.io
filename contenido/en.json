@@ -1,0 +1,241 @@
+{
+  "formacion/11": {
+    "titulo": "PhD in Artificial Intelligence",
+    "detalle": "Universidad Rey Juan Carlos",
+    "texto": "I study how to combine machine learning and metaheuristics to solve combinatorial optimization problems. I work in the GRAFO research group on a predoctoral FPU contract."
+  },
+  "formacion/2025-uimp": {
+    "titulo": "Master's in Artificial Intelligence Research",
+    "detalle": "October 2024 – July 2025 · Universidad Internacional Menéndez Pelayo",
+    "texto": "Master's thesis on artificial intelligence and optimization algorithms for the uncapacitated facility location problem (UFLP)."
+  },
+  "formacion/2024-ucm": {
+    "titulo": "Double Bachelor's in Computer Science and Mathematics",
+    "detalle": "September 2019 – July 2024 · Universidad Complutense de Madrid",
+    "texto": "Average grade of 8.32 out of 10. My Computer Science thesis studied neural networks as heuristics for NP-complete problems (10 out of 10). My Mathematics thesis covered the Perron-Frobenius theorem and its applications (8.3 out of 10)."
+  },
+  "formacion/06": {
+    "titulo": "Fourth year in Granada through the SICUE exchange",
+    "detalle": "September 2022 – July 2023 · Universidad de Granada",
+    "texto": "I spent the fourth year of my double degree there, on the exchange programme between Spanish universities."
+  },
+  "formacion/02": {
+    "titulo": "Final year of high school, science and technology",
+    "detalle": "September 2018 – June 2019 · IES Blas de Otero, Madrid",
+    "texto": "I graduated with honours and a grade of 9.79 out of 10."
+  },
+  "formacion/01": {
+    "titulo": "High school year in the United States",
+    "detalle": "September 2017 – June 2018 · Middle Park High School, Colorado",
+    "texto": "A full school year on an international exchange programme, with a grade of 9.72 out of 10."
+  },
+  "empleo/11": {
+    "titulo": "Predoctoral researcher (FPU)",
+    "detalle": "Universidad Rey Juan Carlos · GRAFO group",
+    "texto": "A contract from the Spanish university teacher training programme (FPU) to complete my PhD thesis in artificial intelligence and optimization."
+  },
+  "empleo/10": {
+    "titulo": "Predoctoral researcher in training, YEI grant",
+    "detalle": "February 2025 · Comunidad de Madrid",
+    "texto": "A contract funded by a competitive grant for hiring predoctoral researchers in training."
+  },
+  "empleo/09": {
+    "titulo": "Scientific and technical research staff",
+    "detalle": "Joined in October 2024 · Universidad Rey Juan Carlos",
+    "texto": "Research and implementation of optimization algorithms in two projects: a new holistic methodology for configuring, comparing and evaluating metaheuristics, and the AI4DDS Chair (Artificial Intelligence for Data Driven Solutions)."
+  },
+  "empleo/07": {
+    "titulo": "Google Summer of Code with OpenAstronomy",
+    "detalle": "May – September 2024 · Remote",
+    "texto": "I developed deep learning architectures for astronomical archives, in collaboration with IPAC-Caltech and the NASA Science Platform Initiative.",
+    "enlaces": [
+      "See the project"
+    ]
+  },
+  "empleo/05": {
+    "titulo": "AI researcher and software developer",
+    "detalle": "July 2022 – February 2023 · Muzpic Technology, Madrid",
+    "texto": "I took part in the conception, design and implementation of the AI algorithm behind the company's main product, and developed its mathematical functions."
+  },
+  "empleo/04": {
+    "titulo": "Web developer",
+    "detalle": "September 2021 – March 2022 · Alpha2Learn Academy, Madrid",
+    "texto": "I designed and built the academy's website from scratch, and handled its maintenance and updates."
+  },
+  "empleo/03-hockey": {
+    "titulo": "Roller hockey coach",
+    "detalle": "September 2020 – June 2022 · Club Hockey Patines Aluche, Madrid",
+    "texto": "I coached a competitive team, ran skills sessions and taught schoolchildren to skate."
+  },
+  "publicaciones/2026-11-grlp": {
+    "titulo": "Applying Neural Combinatorial Optimization for the Generalized Regenerator Location Problem",
+    "detalle": "November 2026 · Advances in Artificial Intelligence, Springer",
+    "texto": "Lucas Martín-García, Isaac Lozano-Osorio, Abraham Duarte and J. Manuel Colmenar",
+    "descripcion": "In an optical network the signal degrades with distance and has to be regenerated along the way. We look for the smallest number of regenerators that keeps every demand node connected. A graph neural network, trained with reinforcement learning, builds the solution and a local search improves it. The method is competitive with the state of the art and, on the largest instances, outperforms a GRASP with the same improvement phase.",
+    "enlaces": [
+      "Read at Springer",
+      "GRAFO page"
+    ]
+  },
+  "publicaciones/2026-03-uflp": {
+    "titulo": "A Machine Learning Enhanced Variable Neighborhood Search Approach for the Uncapacitated Facility Location Problem",
+    "detalle": "2026 · Variable Neighborhood Search (ICVNS 2025), LNCS 16256, pp. 15–30, Springer",
+    "texto": "Lucas Martín-García, Isaac Lozano-Osorio, J. Manuel Colmenar and Belén Melián-Batista",
+    "descripcion": "We decide which facilities to open so that every client is served at the lowest cost. From one run to the next, the algorithm learns which facilities tend to appear in good solutions and uses them as the starting point of a variable neighborhood search. Taking the best of 30 runs, it reaches the optimum in 766 of the 802 test instances.",
+    "enlaces": [
+      "Read at Springer",
+      "PDF"
+    ]
+  },
+  "publicaciones/2025-maeb": {
+    "titulo": "Búsqueda de vecindad variable para el problema de localización de instalaciones sin capacidad",
+    "detalle": "2025 · Proceedings of the XVI MAEB conference, pp. 179–188 · In Spanish",
+    "texto": "Lucas Martín-García, Isaac Lozano-Osorio, J. Manuel Colmenar and Belén Melián-Batista",
+    "descripcion": "A variable neighborhood search for the uncapacitated facility location problem. It opens and closes facilities to balance exploring new solutions with improving those that are already good, and finds near-optimal solutions in little time.",
+    "enlaces": [
+      "Read at OpenReview",
+      "GRAFO page",
+      "Dialnet"
+    ]
+  },
+  "charlas/2025": {
+    "titulo": "XVI Spanish Conference on Metaheuristics, Evolutionary and Bioinspired Algorithms",
+    "detalle": "2025 · MAEB, Donostia",
+    "texto": "The conference where we published our work on variable neighborhood search for uncapacitated facility location."
+  },
+  "charlas/2024-11": {
+    "titulo": "Winter School on Heuristic Optimization and Mathematical Modelling",
+    "detalle": "November 2024 · Universidad Pablo de Olavide, Seville",
+    "texto": "Talk: “Uncapacitated Facility Location Problem”."
+  },
+  "charlas/2024-09": {
+    "titulo": "VII GRAFO Workshop",
+    "detalle": "September 2024 · Universidad Rey Juan Carlos",
+    "texto": "Talk: “Uncapacitated Facility Location Problem”."
+  },
+  "asignaturas/01": {
+    "titulo": "University teaching",
+    "detalle": "Universidad Rey Juan Carlos",
+    "texto": "I teach at URJC while working on my PhD thesis.",
+    "enlaces": [
+      "URJC profile"
+    ]
+  },
+  "tfg/01": {
+    "titulo": "Bachelor's thesis supervisor",
+    "detalle": "Universidad Rey Juan Carlos",
+    "texto": "I have supervised a bachelor's thesis at the university."
+  },
+  "entrenamiento/03": {
+    "titulo": "Competitive programming teacher",
+    "detalle": "Courses",
+    "texto": "I teach courses on solving algorithmic problems."
+  },
+  "entrenamiento/02": {
+    "titulo": "Team coach",
+    "detalle": "SWERC and AdaByron",
+    "texto": "I prepare teams for the Southwestern Europe Regional Contest (SWERC) and for AdaByron, a Spanish programming contest."
+  },
+  "entrenamiento/01": {
+    "titulo": "Organizer and judge",
+    "detalle": "2024–2025 · URJC–AdaByron contest",
+    "texto": "I helped organize the URJC contest and was a judge in the regional phase of AdaByron."
+  },
+  "meritos/9999-fpu": {
+    "titulo": "University Teacher Training grant (FPU)",
+    "detalle": "Universidad Rey Juan Carlos",
+    "texto": "It funds my PhD in artificial intelligence."
+  },
+  "meritos/2025-yei": {
+    "titulo": "Competitive YEI grant",
+    "detalle": "February 2025 · Comunidad de Madrid",
+    "texto": "A grant for hiring predoctoral researchers in training."
+  },
+  "meritos/2022-excelencia": {
+    "titulo": "Academic Excellence Scholarship, two years running",
+    "detalle": "2021 and 2022 · Comunidad de Madrid",
+    "texto": "For academic performance in the 2019–2020 and 2020–2021 academic years."
+  },
+  "distinciones/2019-12": {
+    "titulo": "Diploma for top university admission scores",
+    "detalle": "December 2019 · Universidad Complutense de Madrid",
+    "texto": "I entered university with a score of 13.62 out of 14."
+  },
+  "distinciones/2019-06": {
+    "titulo": "High school graduation with honours",
+    "detalle": "June 2019 · IES Blas de Otero, Madrid",
+    "texto": "Among the top 5% of students in my year."
+  },
+  "distinciones/2017": {
+    "titulo": "Honourable mention in secondary education",
+    "detalle": "May 2017 · IES Blas de Otero, Madrid",
+    "texto": "Among the school's best secondary education records."
+  },
+  "concursos/2024-cloud": {
+    "titulo": "Bronze medal in the Cloudflight Coding Contest",
+    "detalle": "October 2023 and April 2024 · Madrid",
+    "texto": "Third best team in Madrid in two editions of this programming contest."
+  },
+  "concursos/2023-modelizacion": {
+    "titulo": "First prize in the Business Modelling Competition",
+    "detalle": "November 2023 · Universidad Complutense de Madrid and GMV",
+    "texto": "We won as a team of four with a classifier that tells 33 types of fruit apart. The challenge was to train it from very few images, so we generated the rest with data augmentation and generative networks.",
+    "enlaces": [
+      "See the solution"
+    ]
+  },
+  "concursos/2024-jam": {
+    "titulo": "Third place in the Student Game Jam",
+    "detalle": "March 2023 · Universidad de Granada",
+    "texto": "Awarded in the category of best use of artificial intelligence.",
+    "enlaces": [
+      "See the game"
+    ]
+  },
+  "concursos/2022": {
+    "titulo": "Qualified for the AdaByron regional phase",
+    "detalle": "2020 and 2022 · Madrid",
+    "texto": "Solving algorithmic problems as a team, in C++."
+  },
+  "proyectos/2024-openastronomy": {
+    "titulo": "Google Summer of Code · OpenAstronomy",
+    "detalle": "2024 · With IPAC-Caltech and the NASA Science Platform Initiative",
+    "texto": "I was selected for the international Google programme to develop artificial intelligence for astronomy. Telescopes do not observe without pause, so the records of how an object changes in brightness are left full of gaps. I developed recurrent neural networks that learn to fill them in, mentored by Jessica Krick and Shoubaneh Hemmati.",
+    "enlaces": [
+      "Code",
+      "Project blog",
+      "Google project page"
+    ]
+  },
+  "apps/mus": {
+    "titulo": "MusMarca",
+    "detalle": "Android app",
+    "texto": "A scoreboard for playing mus, the Spanish card game, with your phone on the table. It adds points with a tap and lets you undo mistakes. It has passed 10,000 downloads on Google Play.",
+    "enlaces": [
+      "Get it on Google Play"
+    ]
+  },
+  "proyectos/0000-programacion": {
+    "titulo": "Competitive programming solutions",
+    "detalle": "Open repository",
+    "texto": "My solutions to problems from Acepta el Reto, UVa Online Judge, Codeforces and HackerRank.",
+    "enlaces": [
+      "Code"
+    ]
+  },
+  "otros/software": {
+    "titulo": "Tools",
+    "detalle": "",
+    "texto": "C++, C, Python, Java, C#, R, Kotlin, Haskell, Prolog and Bash. Gurobi, MATLAB, Octave and Mathematica for modelling. SQL and Oracle, JavaScript, HTML and CSS, Android Studio, Unity, Linux, Git and LaTeX."
+  },
+  "otros/idiomas": {
+    "titulo": "Languages",
+    "detalle": "",
+    "texto": "Native Spanish. C1 English, certified by Cambridge Advanced (183) and IELTS (7.5). Basic French."
+  },
+  "otros/hockey": {
+    "titulo": "Roller hockey",
+    "detalle": "",
+    "texto": "I have played at national level and hold a level I coaching qualification."
+  }
+}
